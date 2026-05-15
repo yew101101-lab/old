@@ -19,7 +19,7 @@ const FooterActions = () => {
         <li>
           <a href="tel:1234-5678" className="btn btn-secondary btn-icon" aria-label="전화로 문의하기">
             <span>전화로 문의하기</span>
-            <img src="/docs/icon/mi_call.png" alt="" style={{width: '24px', height: '24px', marginLeft: '8px'}} />
+            <img src="/old/docs/icon/mi_call.png" alt="" style={{width: '24px', height: '24px', marginLeft: '8px'}} />
           </a>
         </li>
       </ul>

@@ -49,7 +49,7 @@ const GoodsDetail = () => {
         <div className="cart-popup-overlay" onClick={() => setShowToast(false)}>
           <div className="cart-popup-content" onClick={(e) => e.stopPropagation()}>
             <span className="cart-popup-icon">
-              <img src="/docs/icon/mdi_cart.png" alt="" style={{width: '60px', height: '60px'}} />
+              <img src="/old/docs/icon/mdi_cart.png" alt="" style={{width: '60px', height: '60px'}} />
             </span>
             <h4>장바구니 담기 완료</h4>
             <p>선택하신 상품이 장바구니에 정상적으로 담겼습니다. 지금 확인하시겠습니까?</p>

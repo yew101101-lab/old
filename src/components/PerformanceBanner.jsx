@@ -2,9 +2,9 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const PERFORMANCE_SLIDES = [
-  { id: 1, src: '/docs/image/imgi_10_F20260331143944216100.jpg' },
-  { id: 2, src: '/docs/image/imgi_12_F20260211140859595100.jpg' },
-  { id: 3, src: '/docs/image/imgi_14_F20260407085023430100.jpg' }
+  { id: 1, src: '/old/docs/image/imgi_10_F20260331143944216100.jpg' },
+  { id: 2, src: '/old/docs/image/imgi_12_F20260211140859595100.jpg' },
+  { id: 3, src: '/old/docs/image/imgi_14_F20260407085023430100.jpg' }
 ];
 
 const PerformanceBanner = () => {

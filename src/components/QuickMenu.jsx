@@ -1,9 +1,9 @@
 import React from 'react';
 
 const menuItems = [
-  { id: 1, label: '오시는길', icon: '/docs/icon/bx_map.png', description: '박물관 위치 및 교통편 안내' },
-  { id: 2, label: '쉬어가기', icon: '/docs/icon/lucide-lab_coffee.png', description: '카페 및 편의시설 안내' },
-  { id: 3, label: '공간빌리기', icon: '/docs/icon/tdesign_building-2.png', description: '대관 서비스 신청' },
+  { id: 1, label: '오시는길', icon: '/old/docs/icon/bx_map.png', description: '박물관 위치 및 교통편 안내' },
+  { id: 2, label: '쉬어가기', icon: '/old/docs/icon/lucide-lab_coffee.png', description: '카페 및 편의시설 안내' },
+  { id: 3, label: '공간빌리기', icon: '/old/docs/icon/tdesign_building-2.png', description: '대관 서비스 신청' },
 ];
 
 const QuickMenu = () => {

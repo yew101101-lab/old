@@ -5,22 +5,22 @@ import { MOCK_GOODS_ALL } from '../pages/GoodsAll';
 
 const SLIDES = [
   [
-    { id: 1, src: '/docs/goods image/imgi_31_202401170959130808100.jpg' },
-    { id: 2, src: '/docs/goods image/imgi_32_202511271926290659100.jpg' },
-    { id: 3, src: '/docs/goods image/imgi_33_202507181940020586100.jpg' },
-    { id: 4, src: '/docs/goods image/imgi_34_202407011508030999100.jpg' }
+    { id: 1, src: '/old/docs/goods image/imgi_31_202401170959130808100.jpg' },
+    { id: 2, src: '/old/docs/goods image/imgi_32_202511271926290659100.jpg' },
+    { id: 3, src: '/old/docs/goods image/imgi_33_202507181940020586100.jpg' },
+    { id: 4, src: '/old/docs/goods image/imgi_34_202407011508030999100.jpg' }
   ],
   [
-    { id: 5, src: '/docs/goods image/imgi_35_202503271838270130100.jpg' },
-    { id: 6, src: '/docs/goods image/imgi_36_202411211546560326100.jpg' },
-    { id: 7, src: '/docs/goods image/imgi_37_202601281740270409100.jpg' },
-    { id: 8, src: '/docs/goods image/imgi_38_202512011418430365100.jpg' }
+    { id: 5, src: '/old/docs/goods image/imgi_35_202503271838270130100.jpg' },
+    { id: 6, src: '/old/docs/goods image/imgi_36_202411211546560326100.jpg' },
+    { id: 7, src: '/old/docs/goods image/imgi_37_202601281740270409100.jpg' },
+    { id: 8, src: '/old/docs/goods image/imgi_38_202512011418430365100.jpg' }
   ],
   [
-    { id: 9, src: '/docs/goods image/imgi_39_202602041546380881100.jpg' },
-    { id: 10, src: '/docs/goods image/imgi_40_202408161552210680100.jpg' },
-    { id: 11, src: '/docs/goods image/imgi_41_202511181450500832100.jpg' },
-    { id: 12, src: '/docs/goods image/imgi_42_202602051834330458100.jpg' }
+    { id: 9, src: '/old/docs/goods image/imgi_39_202602041546380881100.jpg' },
+    { id: 10, src: '/old/docs/goods image/imgi_40_202408161552210680100.jpg' },
+    { id: 11, src: '/old/docs/goods image/imgi_41_202511181450500832100.jpg' },
+    { id: 12, src: '/old/docs/goods image/imgi_42_202602051834330458100.jpg' }
   ]
 ];
 
@@ -113,7 +113,7 @@ const GoodsBanner = () => {
                       onClick={(e) => handleAddToCart(e, item)}
                       aria-label="장바구니 담기"
                     >
-                      <img src="/docs/icon/mdi_cart.png" alt="" style={{width: '24px', height: '24px'}} />
+                      <img src="/old/docs/icon/mdi_cart.png" alt="" style={{width: '24px', height: '24px'}} />
                     </button>
                   </div>
                 ))}

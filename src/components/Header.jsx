@@ -30,11 +30,11 @@ const Header = () => {
 
       <nav className="icon-group" aria-label="상단 메뉴">
         <button aria-label="검색창 열기" className="icon-button" type="button">
-          <img src="/docs/icon/mingcute_search-line.png" alt="" className="header-icon-img" />
+          <img src="/old/docs/icon/mingcute_search-line.png" alt="" className="header-icon-img" />
         </button>
 
         <Link to="/cart" aria-label="장바구니 확인" className="icon-button" style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <img src="/docs/icon/mdi_cart.png" alt="" className="header-icon-img" />
+          <img src="/old/docs/icon/mdi_cart.png" alt="" className="header-icon-img" />
           {cartCount > 0 && (
             <span className="cart-badge">{cartCount}</span>
           )}

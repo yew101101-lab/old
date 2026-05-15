@@ -10,7 +10,7 @@ export const MOCK_PERFORMANCES = [
     cast: '출연진',
     price: '10,000원',
     location: '국립중앙박물관 극장 용',
-    image: '/docs/image/imgi_19_F20260331144042486100.jpg'
+    image: '/old/docs/image/imgi_19_F20260331144042486100.jpg'
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ export const MOCK_PERFORMANCES = [
     cast: '극단 아리랑',
     price: '15,000원',
     location: '어린이박물관 야외마당',
-    image: '/docs/image/imgi_16_F20260409131127619100.jpg'
+    image: '/old/docs/image/imgi_16_F20260409131127619100.jpg'
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ export const MOCK_PERFORMANCES = [
     cast: '아트위캔',
     price: '무료',
     location: '국립중앙박물관 대강당',
-    image: '/docs/image/imgi_15_F20260409131301833100.jpg'
+    image: '/old/docs/image/imgi_15_F20260409131301833100.jpg'
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ export const MOCK_PERFORMANCES = [
     cast: '국립국악관현악단',
     price: '30,000원',
     location: '국립중앙박물관 극장 용',
-    image: '/docs/image/imgi_17_F20260403205231560100.jpg'
+    image: '/old/docs/image/imgi_17_F20260403205231560100.jpg'
   }
 ];
 
