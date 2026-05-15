@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useCart } from '../contexts/CartContext';
 
 import logoImg from '../../docs/image/imgi_1_logo.png';
+import searchIcon from '../../public/docs/icon/mingcute_search-line.png';
+import cartIcon from '../../public/docs/icon/mdi_cart.png';
 
 const Header = () => {
   const { cartCount } = useCart();
@@ -32,11 +34,11 @@ const Header = () => {
 
       <nav className="icon-group" aria-label="상단 메뉴">
         <button aria-label="검색창 열기" className="icon-button" type="button">
-          <img src="/old/docs/icon/mingcute_search-line.png" alt="" className="header-icon-img" />
+          <img src={searchIcon} alt="" className="header-icon-img" />
         </button>
 
         <Link to="/cart" aria-label="장바구니 확인" className="icon-button" style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <img src="/old/docs/icon/mdi_cart.png" alt="" className="header-icon-img" />
+          <img src={cartIcon} alt="" className="header-icon-img" />
           {cartCount > 0 && (
             <span className="cart-badge">{cartCount}</span>
           )}
