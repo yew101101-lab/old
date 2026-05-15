@@ -1,0 +1,140 @@
+.rest-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px var(--pad);
+  color: var(--text);
+}
+
+.rest-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.rest-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.rest-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.facility-card {
+  background: #fff;
+  border: 1px solid var(--divider);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.facility-card-header {
+  background: #f8f9fa;
+  padding: 24px 30px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.facility-category {
+  display: inline-block;
+  padding: 6px 12px;
+  background: var(--primary);
+  color: white;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.category-restaurant {
+  background: var(--primary);
+}
+
+.category-cafe {
+  background: #d35400; /* Coffee brown/orange */
+}
+
+.category-store {
+  background: #27ae60; /* Fresh green */
+}
+
+.facility-name {
+  font-size: 24px;
+  font-weight: 800;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.facility-card-body {
+  padding: 30px;
+}
+
+.info-row {
+  display: flex;
+  margin-bottom: 20px;
+  align-items: flex-start;
+}
+
+.info-row:last-child {
+  margin-bottom: 0;
+}
+
+.info-label {
+  flex: 0 0 100px;
+  font-weight: 700;
+  color: #555;
+  font-size: 15px;
+  padding-top: 2px;
+}
+
+.info-value {
+  flex: 1;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.info-value.tel {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.hours-list p {
+  margin: 0 0 6px 0;
+}
+
+.hours-list p:last-child {
+  margin-bottom: 0;
+}
+
+.notice-text {
+  font-size: 13px;
+  color: #888;
+  margin-top: 8px !important;
+}
+
+@media (min-width: 768px) {
+  .facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .facilities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

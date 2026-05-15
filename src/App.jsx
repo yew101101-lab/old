@@ -13,6 +13,10 @@ import GoodsDetail from './pages/GoodsDetail';
 import Cart from './pages/Cart';
 import PerformanceAll from './pages/PerformanceAll';
 import PerformanceDetail from './pages/PerformanceDetail';
+import Directions from './pages/Directions';
+import Rental from './pages/Rental';
+import RestArea from './pages/RestArea';
+import FAQ from './pages/FAQ';
 import { CartProvider } from './contexts/CartContext';
 import shopImg from '../docs/shop02.jpg';
 
@@ -80,6 +84,10 @@ function App() {
             {/* 공연 관련 라우트 */}
             <Route path="/performance/all" element={<PerformanceAll />} />
             <Route path="/performance/:id" element={<PerformanceDetail />} />
+            <Route path="/directions" element={<Directions />} />
+            <Route path="/rental" element={<Rental />} />
+            <Route path="/rest" element={<RestArea />} />
+            <Route path="/faq" element={<FAQ />} />
           </Routes>
         </main>
 

@@ -1,0 +1,164 @@
+.directions-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px var(--pad);
+  color: var(--text);
+}
+
+.directions-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.directions-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.directions-subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Map Section */
+.directions-map-section {
+  margin-bottom: 80px;
+}
+
+.map-container {
+  width: 100%;
+  background: #f0f0f0;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 32px;
+}
+
+.map-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.address-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 32px;
+  background: white;
+  border: 1px solid var(--divider);
+  border-radius: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.info-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Transport Info */
+.transport-section {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 32px;
+}
+
+.transport-item {
+  background: #fdfdfd;
+  border: 1px solid var(--divider);
+  border-radius: 24px;
+  padding: 40px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transport-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+}
+
+.transport-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.transport-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.transport-icon img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.transport-header h3 {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.transport-content {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.transport-content ul {
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.transport-content li {
+  margin-bottom: 8px;
+}
+
+.info-box {
+  margin-top: 24px;
+  padding: 24px;
+  background: #f0f4f8;
+  border-radius: 16px;
+}
+
+.box-title {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 12px;
+}
+
+/* Tablet & Desktop */
+@media (min-width: 1024px) {
+  .transport-section {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .transport-item {
+    height: 100%;
+  }
+
+  .directions-title {
+    font-size: 40px;
+  }
+}

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const FooterActions = () => {
   return (
@@ -11,10 +12,10 @@ const FooterActions = () => {
           </button>
         </li>
         <li>
-          <button className="btn btn-outline" type="button" aria-label="자주 묻는 질문">
+          <Link to="/faq" className="btn btn-outline" aria-label="자주 묻는 질문 페이지로 이동">
             <span>자주 묻는 질문</span>
             <span className="arrow" aria-hidden="true">›</span>
-          </button>
+          </Link>
         </li>
         <li>
           <a href="tel:1234-5678" className="btn btn-outline" aria-label="전화로 문의하기">

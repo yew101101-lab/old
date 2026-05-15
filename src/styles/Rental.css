@@ -1,0 +1,130 @@
+.rental-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px var(--pad);
+  color: var(--text);
+}
+
+.rental-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.rental-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.rental-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.rental-contact {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #f8f9fa;
+  border: 1px solid var(--divider);
+  border-radius: 50px;
+  font-size: 16px;
+}
+
+.rental-contact strong {
+  color: var(--primary);
+}
+
+.rental-contact span {
+  font-weight: 700;
+  color: #333;
+}
+
+/* Process Section */
+.rental-process-section {
+  margin-top: 40px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 24px;
+}
+
+.process-card {
+  background: #ffffff;
+  border: 1px solid var(--divider);
+  border-radius: 20px;
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+  border-color: rgba(0,0,0,0.1);
+}
+
+.process-step-number {
+  font-size: 48px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.04);
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  line-height: 1;
+}
+
+.process-step-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  position: relative;
+  z-index: 1;
+}
+
+.process-step-content {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.process-step-content li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.process-step-content li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .rental-title {
+    font-size: 44px;
+  }
+}
