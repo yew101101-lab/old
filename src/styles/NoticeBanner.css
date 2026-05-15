@@ -1,0 +1,312 @@
+.notice-content-wrapper {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.calendar-container {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.calendar-header span {
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.calendar-day-header {
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--text-sub);
+  padding-bottom: 8px;
+}
+
+.calendar-day-header:first-child { color: #ff6b6b; }
+.calendar-day-header:last-child { color: #4ecdc4; }
+
+.calendar-cell {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.calendar-cell.empty-cell {
+  background: transparent !important;
+  pointer-events: none; /* 빈 날짜 칸(1일 앞쪽 빈 공간 등)은 아예 클릭/호버 방지 */
+}
+
+.calendar-cell.active-day {
+  background: transparent; /* 일정이 없는 날(숫자만 있는 날)도 배경색 없음 */
+}
+
+.calendar-cell.has-events:hover {
+  background: rgba(0, 82, 56, 0.05); /* 일정이 있는 날에만 부드러운 호버 배경 */
+  cursor: pointer;
+}
+
+.event-bars-container {
+  width: 100%;
+  margin-top: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+}
+
+.event-bar {
+  height: 6px;
+  width: 100%; /* 셀 전체 너비 차지 */
+  opacity: 0.8;
+}
+
+.event-bar.start {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  margin-left: 10%;
+  width: 90%;
+}
+
+.event-bar.end {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  width: 90%;
+}
+
+.event-bar.start.end {
+  margin-left: 10%;
+  width: 80%;
+}
+
+.calendar-legend {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-item .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.notice-text-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notice-text-section li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.notice-text-section li:hover {
+  text-decoration: underline;
+}
+
+.notice-badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.notice-badge.notice { background: #e8f0fe; color: var(--primary); }
+.notice-badge.event { background: #fff0f0; color: #ff6b6b; }
+.notice-badge.news { background: #f0f0f0; color: var(--text-sub); }
+
+/* --- 팝업 오버레이 스타일 --- */
+.calendar-event-popup {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border-radius: 8px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.popup-header h3 {
+  font-size: 18px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.popup-close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--text-sub);
+}
+
+.popup-body {
+  flex: 1;
+}
+
+.event-details {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: left;
+}
+
+.event-tag {
+  display: inline-block;
+  width: 32px;
+  height: 6px;
+  border-radius: 3px;
+  margin-bottom: 12px;
+}
+
+.event-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.event-info {
+  font-size: 14px;
+  color: var(--text-sub);
+  margin-bottom: 6px;
+}
+
+.no-event {
+  display: flex;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+.calendar-cell.selected {
+  background: var(--primary) !important;
+  color: #fff;
+  font-weight: 700;
+}
+
+.calendar-cell.selected .day-number {
+  color: #fff;
+}
+
+/* =============================================
+   데스크탑 레이아웃 (1248px 이상)
+   ============================================= */
+@media (min-width: 1248px) {
+  .notice-content-wrapper {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr; /* 달력 영역을 텍스트 영역보다 더 넓게 배정 */
+    gap: 40px;
+    align-items: start;
+    max-width: 1000px; /* 전체 캘린더/공지 박스의 최대 너비를 좀 더 시원하게 확장 */
+    padding: 32px 40px;
+  }
+
+  .calendar-container {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    border-right: 1px solid var(--divider); /* 오른쪽 테두리로 구분선 변경 */
+    padding-right: 40px;
+  }
+
+  /* 데스크탑 팝업 크기 및 글자 확대 */
+  .calendar-event-popup {
+    padding: 32px;
+  }
+
+  .popup-header h3 {
+    font-size: 24px; /* 헤더 폰트 확대 */
+  }
+
+  .popup-close-btn {
+    font-size: 28px; /* 닫기 버튼 확대 */
+    padding: 8px;
+  }
+
+  .event-title {
+    font-size: 18px; /* 이벤트 제목 확대 */
+  }
+
+  .event-info {
+    font-size: 15px; /* 이벤트 정보 폰트 확대 */
+  }
+
+  .notice-text-section ul {
+    gap: 16px; /* 텍스트 간격 확대 */
+    margin-top: 24px; /* 위쪽 여백 주어 달력과 세로 균형 맞춤 */
+  }
+
+  .notice-text-section li {
+    font-size: 16px;
+  }
+}
