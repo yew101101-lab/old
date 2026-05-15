@@ -285,7 +285,7 @@ svg.header-icon-img {
 }
 
 .section-divider {
-  height: 16px;
+  height: 60px; /* 16px에서 60px로 대폭 상향 */
   background: #f8f9fa;
   border-top: 1px solid var(--divider);
   border-bottom: 1px solid var(--divider);
@@ -295,7 +295,7 @@ svg.header-icon-img {
   font-size: 24px;
   font-weight: 800;
   text-align: center;
-  margin-bottom: 32px;
+  margin-bottom: 48px; /* 32px에서 48px로 상향 */
   padding: 0 var(--pad);
   color: var(--text);
   line-height: 1.4;
@@ -325,18 +325,20 @@ svg.header-icon-img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 20px 10px;
+  justify-content: center;
+  padding: 15px 10px;
   background: white;
   border: 1px solid var(--divider);
   border-radius: var(--radius);
   cursor: pointer;
   transition: all 0.2s;
+  /* aspect-ratio 제거: 부모 높이에 맞춰 유연하게 조절됨 */
 }
 
 .menu-item:hover { background: var(--secondary); transform: translateY(-4px); }
 
 .icon-box {
-  width: 64px; height: 64px;
+  width: 60px; height: 60px; /* 고정 크기 대신 유연한 크기 유지 */
   background: var(--secondary);
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
@@ -363,20 +365,73 @@ svg.header-icon-img {
 @media (min-width: 1024px) {
   .goods-section {
     display: grid;
-    grid-template-areas: "title title" "quickmenu goods" "actions actions";
+    /* 그리드 영역을 세분화: 퀵 메뉴와 이미지 뷰포트가 같은 행(B)에 위치하도록 함 */
+    grid-template-areas: 
+      "title title" 
+      "quickmenu viewport" 
+      "empty controls" 
+      "actions actions";
     grid-template-columns: 320px 1fr;
+    grid-template-rows: auto auto auto auto;
     max-width: 1248px; margin: 0 auto; gap: 0 40px;
     padding: 60px 20px;
+    align-items: stretch;
   }
   .goods-section-title { grid-area: title; padding-bottom: 40px; }
-  .quick-menu { grid-area: quickmenu; display: flex; flex-direction: column; padding: 0; gap: 24px; }
-  .goods-banner { grid-area: goods; padding: 0; }
+  
+  /* 퀵 메뉴: 이미지 뷰포트(viewport) 행에 위치하며 높이를 꽉 채움 */
+  .quick-menu { 
+    grid-area: quickmenu; 
+    display: flex; 
+    flex-direction: column; 
+    padding: 0; 
+    margin: 0;
+    gap: 20px; 
+    height: 100%;
+    justify-content: space-between; /* 상하단 끝을 그리드와 일치시킴 */
+  }
+
+  /* 굿즈 배너 전체: 레이아웃 간섭을 피하기 위해 display: contents 사용 */
+  .goods-banner { 
+    display: contents; 
+  }
+
+  .goods-slider-container {
+    display: contents;
+  }
+
+  /* 굿즈 그리드 영역: 퀵 메뉴와 높이를 공유하는 핵심 영역 */
+  .goods-slider-viewport { 
+    grid-area: viewport; 
+    height: 100%;
+    display: flex;
+    align-items: flex-start; /* 그리드 높이가 실제 콘텐츠에 맞춰지도록 함 */
+  }
+
+  /* 실제 그리드 내부 */
+  .goods-image-grid {
+    width: 100%;
+  }
+
+  /* 컨트롤러 영역: 퀵 메뉴 아래쪽(empty) 옆에 위치하여 높이 간섭 배제 */
+  .goods-slider-controls {
+    grid-area: controls;
+    padding-top: 20px;
+    margin: 0;
+  }
+
+  .quick-menu .menu-item {
+    flex: 1;
+    min-height: 0;
+    margin: 0;
+  }
+
   .goods-banner-actions { grid-area: actions; margin-top: 40px; }
 }
 
 /* Goods Banner & Slider */
-.goods-banner { padding: 60px var(--pad); background: white; max-width: 1200px; margin: 0 auto; }
-.performance-banner { padding: 80px var(--pad); background: #f8f9fa; }
+.goods-banner { padding: 100px var(--pad); background: white; max-width: 1200px; margin: 0 auto; }
+.performance-banner { padding: 120px var(--pad); background: #f8f9fa; }
 
 .goods-slider-container { width: 100%; position: relative; }
 .goods-slider-viewport { width: 100%; overflow: hidden; border-radius: 20px; }
@@ -418,16 +473,34 @@ svg.header-icon-img {
 }
 .quick-cart-btn:hover { transform: scale(1.1) rotate(5deg); background: var(--white); }
 
-.slider-indicators { display: flex; gap: 10px; justify-content: center; margin: 32px 0 16px; }
+.goods-slider-controls { 
+  display: flex; 
+  flex-direction: row; /* 한 줄로 배치 */
+  align-items: center; 
+  justify-content: flex-end; /* 오른쪽 정렬 */
+  gap: 32px; 
+  margin-top: 24px;
+}
+
+.slider-indicators { 
+  display: flex; 
+  gap: 10px; 
+  margin: 0; /* 기존 여백 제거 */
+}
+
 .indicator-dot { width: 10px; height: 10px; border-radius: 50%; background: #ddd; cursor: pointer; transition: all 0.4s; }
 .indicator-dot.active { width: 30px; border-radius: 5px; background: var(--primary); }
 
-.goods-slider-controls { display: flex; flex-direction: column; align-items: center; gap: 20px; }
-.slider-buttons-group { display: flex; align-items: center; gap: 24px; }
+.slider-buttons-group { 
+  display: flex; 
+  align-items: center; 
+  gap: 12px; /* 버튼 사이 간격 축소 */
+}
+
 .slider-btn, .slider-btn-play { 
   background: var(--white); border: 1px solid var(--divider); 
-  width: 52px; height: 52px; border-radius: 50%;
-  cursor: pointer; font-size: 20px; color: var(--text); 
+  width: 44px; height: 44px; border-radius: 50%; /* 크기 약간 축소 */
+  cursor: pointer; font-size: 18px; color: var(--text); 
   display: flex; align-items: center; justify-content: center;
   transition: all 0.3s;
 }
@@ -442,7 +515,7 @@ svg.header-icon-img {
   flex-direction: column; 
   gap: 16px; 
   padding: 0 var(--pad); 
-  margin-top: 32px; 
+  margin-top: 60px; /* 32px에서 60px로 상향 */
   width: 100%;
 }
 .goods-banner-actions { 
@@ -501,6 +574,6 @@ svg.header-icon-img {
 }
 
 .footer-actions { padding: 40px var(--pad) 80px; background: #fafafa; border-top: 1px solid var(--divider); }
-.footer-action-list { list-style: none; display: flex; flex-direction: column; gap: 12px; max-width: 600px; margin: 0 auto; }
+.footer-action-list { list-style: none; display: flex; flex-direction: column; gap: 20px; max-width: 600px; margin: 0 auto; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }

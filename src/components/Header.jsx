@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../contexts/CartContext';
 
+import logoImg from '../../docs/image/imgi_1_logo.png';
+
 const Header = () => {
   const { cartCount } = useCart();
 
@@ -10,7 +12,7 @@ const Header = () => {
       <div className="logo-container">
         <Link to="/" aria-label="국립박물관문화재단 홈으로 이동">
           <img
-            src="/docs/image/imgi_1_logo.png"
+            src={logoImg}
             alt="국립박물관문화재단"
             className="logo"
             onError={(e) => {

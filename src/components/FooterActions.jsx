@@ -17,9 +17,9 @@ const FooterActions = () => {
           </button>
         </li>
         <li>
-          <a href="tel:1234-5678" className="btn btn-secondary btn-icon" aria-label="전화로 문의하기">
+          <a href="tel:1234-5678" className="btn btn-outline" aria-label="전화로 문의하기">
             <span>전화로 문의하기</span>
-            <img src="/old/docs/icon/mi_call.png" alt="" style={{width: '24px', height: '24px', marginLeft: '8px'}} />
+            <img src="/old/docs/icon/mi_call.png" alt="" style={{width: '24px', height: '24px', opacity: 0.7}} />
           </a>
         </li>
       </ul>
