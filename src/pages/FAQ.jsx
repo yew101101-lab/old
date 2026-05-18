@@ -70,7 +70,7 @@ const FAQ = () => {
                 onClick={() => toggleAccordion(index)}
               >
                 <span className="q-mark">Q</span>
-                <h3>{item.question}</h3>
+                <h2>{item.question}</h2>
                 <span className="toggle-icon">{activeIndex === index ? '−' : '+'}</span>
               </div>
               

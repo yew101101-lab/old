@@ -15,7 +15,7 @@ const Cart = () => {
           <span className="empty-icon">
             <img src="/docs/icon/mdi_cart.png" alt="" className="empty-cart-img" />
           </span>
-          <h2>장바구니가 비어 있습니다.</h2>
+          <h1 className="cart-title">장바구니가 비어 있습니다.</h1>
           <p>국립박물관의 소중한 선물을 담아보세요.</p>
           <button className="btn-shop-now" onClick={() => navigate('/')}>
             상품 보러 가기
@@ -33,7 +33,7 @@ const Cart = () => {
             <path d="M15 18L9 12L15 6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
         </button>
-        <h2 className="cart-title">장바구니</h2>
+        <h1 className="cart-title">장바구니</h1>
         <div style={{width: '44px'}}></div> {/* 밸런스 유지용 */}
       </div>
 

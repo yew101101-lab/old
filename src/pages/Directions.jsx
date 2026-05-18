@@ -39,7 +39,7 @@ const Directions = () => {
             <span className="transport-icon">
               <img src={subwayIcon} alt="지하철" />
             </span>
-            <h3>지하철 이용 시</h3>
+            <h2>지하철 이용 시</h2>
           </div>
           <div className="transport-content">
             <p><strong>4호선 / 경의중앙선</strong></p>
@@ -63,7 +63,7 @@ const Directions = () => {
             <span className="transport-icon">
               <img src={busIcon} alt="버스" />
             </span>
-            <h3>버스 이용 시</h3>
+            <h2>버스 이용 시</h2>
           </div>
           <div className="transport-content">
             <p><strong>400번, 502번</strong></p>
@@ -78,7 +78,7 @@ const Directions = () => {
             <span className="transport-icon">
               <img src={carIcon} alt="자가용" />
             </span>
-            <h3>자가용 이용 시</h3>
+            <h2>자가용 이용 시</h2>
           </div>
           <div className="transport-content">
             <ul>
