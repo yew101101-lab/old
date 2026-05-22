@@ -138,3 +138,269 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Clickable card style */
+.facility-card.clickable {
+  cursor: pointer;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--divider);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.facility-card:hover .view-detail-text {
+  text-decoration: underline;
+}
+
+.facility-card:hover .arrow-icon {
+  transform: translateX(6px);
+}
+
+.arrow-icon {
+  transition: transform 0.2s ease;
+}
+
+/* Modal Styling */
+.facility-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  padding: 40px 24px;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.facility-modal-content {
+  background: #ffffff;
+  width: calc(100% - 48px);
+  max-width: 520px;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 400;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+  color: #111;
+  transform: rotate(90deg);
+}
+
+.modal-header {
+  background: #f8f9fa;
+  padding: 36px 48px 24px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.modal-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+}
+
+.modal-body {
+  padding: 36px;
+}
+
+.category-modal .modal-body {
+  padding: 0;
+}
+
+.category-modal-body {
+  max-height: 65vh;
+  overflow-y: auto;
+  padding: 36px 48px 40px;
+}
+
+/* Custom Scrollbar for Modal Body */
+.category-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.category-modal-body::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+.category-modal-body::-webkit-scrollbar-thumb {
+  background: #dddddd;
+  border-radius: 3px;
+}
+
+.category-modal-body::-webkit-scrollbar-thumb:hover {
+  background: #cccccc;
+}
+
+.modal-facility-item {
+  border-bottom: 1px solid var(--divider);
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.modal-facility-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.modal-facility-name {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 22px;
+  letter-spacing: -0.5px;
+}
+
+.modal-facility-details {
+  background: #fafafa;
+  padding: 28px 32px;
+  border-radius: 16px;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+
+.modal-info-row {
+  display: flex;
+  margin-bottom: 22px;
+  align-items: flex-start;
+}
+
+.modal-info-row:last-child {
+  margin-bottom: 0;
+}
+
+.modal-info-label {
+  flex: 0 0 90px;
+  font-weight: 600;
+  color: #64748b;
+  font-size: 16px;
+  padding-top: 2px;
+  margin-right: 16px;
+  letter-spacing: -0.3px;
+}
+
+.modal-info-value {
+  flex: 1;
+  color: #334155;
+  font-size: 16px;
+  line-height: 1.8;
+  letter-spacing: -0.3px;
+}
+
+.modal-info-value.tel {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.modal-hours-list p {
+  margin: 0 0 10px 0;
+}
+
+.modal-hours-list p:last-child {
+  margin-bottom: 0;
+}
+
+.modal-notice-text {
+  font-size: 14px;
+  color: #e74c3c;
+  font-weight: 600;
+  margin-top: 14px !important;
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Category Representative Cards Styling */
+.category-desc {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  min-height: 48px;
+}
+
+.category-meta-info {
+  background: #fcfcfc;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.03);
+  margin-bottom: 8px;
+}
+
+.count-value {
+  font-weight: 800;
+  color: var(--primary) !important;
+}
+
+.category-ediya {
+  background: #0f2a4a; /* 이디야 네이비 테마 */
+}
+
+.category-twosome {
+  background: #c0392b; /* 투썸 레드 테마 */
+}
+
+.four-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media (min-width: 600px) {
+  .four-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .four-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

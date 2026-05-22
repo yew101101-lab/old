@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import '../styles/Directions.css';
 import mapImg from '../../public/docs/image/imgi_13_20250703091016_gudzansi.png';
+import mapPinIcon from '../../public/docs/icon/bx_map.png';
+import callIcon from '../../public/docs/icon/mi_call.png';
 import subwayIcon from '../../public/docs/icon/ri_subway-line.png';
 import busIcon from '../../public/docs/icon/boxicons_bus.png';
 import carIcon from '../../public/docs/icon/boxicons_car.png';
@@ -22,13 +24,23 @@ const Directions = () => {
           <img src={mapImg} alt="국립박물관문화재단 약도" className="map-image" />
         </div>
         <div className="address-info">
-          <div className="info-item">
-            <span className="info-label">주소</span>
-            <span className="info-value">서울특별시 용산구 서빙고로 137 (용산동 6가 168-6)</span>
+          <div className="info-card">
+            <div className="info-icon-wrapper">
+              <img src={mapPinIcon} alt="주소 아이콘" className="info-icon" />
+            </div>
+            <div className="info-content">
+              <span className="info-label">주소</span>
+              <span className="info-value">서울특별시 용산구 서빙고로 137 (용산동 6가 168-6)</span>
+            </div>
           </div>
-          <div className="info-item">
-            <span className="info-label">대표전화</span>
-            <span className="info-value">1544-5955</span>
+          <div className="info-card">
+            <div className="info-icon-wrapper">
+              <img src={callIcon} alt="대표전화 아이콘" className="info-icon" />
+            </div>
+            <div className="info-content">
+              <span className="info-label">대표전화</span>
+              <span className="info-value highlight">1544-5955</span>
+            </div>
           </div>
         </div>
       </section>
