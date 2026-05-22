@@ -19,6 +19,7 @@ import RestArea from './pages/RestArea';
 import FAQ from './pages/FAQ';
 import { CartProvider } from './contexts/CartContext';
 import shopImg from '../docs/shop02.jpg';
+import Footer from './components/Footer';
 
 const Divider = () => <div className="section-divider" role="presentation" />;
 
@@ -91,9 +92,7 @@ function App() {
           </Routes>
         </main>
 
-        <footer className="footer-info sr-only">
-          <p>&copy; 2026 국립박물관문화재단. 모든 권리 보유.</p>
-        </footer>
+        <Footer />
       </div>
     </BrowserRouter>
     </CartProvider>

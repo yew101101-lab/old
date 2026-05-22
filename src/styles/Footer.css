@@ -1,0 +1,150 @@
+.site-footer {
+  background: #1e293b; /* Sleek slate dark background */
+  color: #94a3b8;
+  padding: 60px 0 40px 0;
+  font-family: inherit;
+  border-top: 1px solid #334155;
+  margin-top: auto; /* Push footer down if layout uses flex-direction column */
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+.footer-brand {
+  max-width: 400px;
+}
+
+.footer-logo-text {
+  color: #f8fafc;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.footer-slogan {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+.footer-links-group {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 480px) {
+  .footer-links-group {
+    gap: 60px;
+  }
+}
+
+.footer-links-col h4 {
+  color: #f8fafc;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.footer-links-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links-col ul li a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer-links-col ul li a:hover {
+  color: #38bdf8; /* Soft blue on hover */
+}
+
+.footer-links-col ul li a.policy-link {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.footer-links-col ul li a.policy-link:hover {
+  color: #38bdf8;
+}
+
+.footer-divider {
+  height: 1px;
+  background: #334155;
+  margin-bottom: 30px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+}
+
+.footer-info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-info-details .info-item {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.footer-info-details .info-item span {
+  font-weight: 600;
+  color: #94a3b8;
+  margin-right: 6px;
+}
+
+.footer-info-details .info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.footer-copyright p {
+  margin: 0;
+}
