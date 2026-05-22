@@ -525,9 +525,14 @@ svg.header-icon-img {
 }
 
 @media (min-width: 720px) {
-  .banner-actions { max-width: 500px; margin: 40px auto 0; }
-  .goods-banner-actions { flex-direction: row; } /* 태블릿부턴 가로 배치 */
-  .goods-banner-actions .btn { flex: 1; }
+  .banner-actions { max-width: 640px; margin: 40px auto 0; }
+  .goods-banner-actions { flex-direction: row; gap: 16px; } /* 태블릿부턴 가로 배치 */
+  .goods-banner-actions .btn { 
+    flex: 1; 
+    height: 56px; /* 버튼 높이 증가 */
+    font-size: 18px; /* 글자 크기 증가 */
+    padding: 0 32px; /* 좌우 패딩 증가 */
+  }
 }
 
 @media (min-width: 1024px) {
